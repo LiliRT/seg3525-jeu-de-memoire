@@ -1,0 +1,23 @@
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.result-box {
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 1rem;
+  border: 2px solid var(--secondary);
+  border-radius: 12px;
+}
+
+.result-box strong {
+  display: block;
+  font-size: 2rem;
+}
+
+.time-result {
+  white-space: nowrap;
+}
